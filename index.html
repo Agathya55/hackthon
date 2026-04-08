@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SkillForge AI — An AI-powered platform that analyzes your skills, identifies gaps, and creates personalized training programs aligned with your career goals.">
+  <meta name="theme-color" content="#0a0a1a">
+  <title>SkillForge AI — Personalized Career Training Platform</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+  <!-- Animated Background Mesh -->
+  <div class="bg-mesh"></div>
+
+  <!-- Top Navigation -->
+  <nav class="top-nav nav-hidden" id="main-nav">
+    <div class="nav-inner">
+      <div class="logo">
+        <div class="logo-icon">⚡</div>
+        SkillForge AI
+      </div>
+      <ul class="nav-links" id="nav-links">
+        <li><button data-view="dashboard" class="active">📈 Dashboard</button></li>
+        <li><button data-view="roadmap">🗺️ Roadmap</button></li>
+        <li><button data-view="assessment">📝 Assessment</button></li>
+        <li><button data-view="onboarding">⚙️ Settings</button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Views Container -->
+  <main>
+    <!-- Landing Page -->
+    <section class="view active" id="view-landing"></section>
+
+    <!-- Onboarding -->
+    <section class="view" id="view-onboarding"></section>
+
+    <!-- Assessment -->
+    <section class="view" id="view-assessment"></section>
+
+    <!-- Dashboard -->
+    <section class="view" id="view-dashboard"></section>
+
+    <!-- Roadmap -->
+    <section class="view" id="view-roadmap"></section>
+  </main>
+
+  <!-- Toast Notifications -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- App Script (ES Module) -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>
